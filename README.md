@@ -5,7 +5,6 @@ The cluster in [home-cluster](https://github.com/Jdavid77/home-cluster) depends 
 
 | Stack | Role |
 |---|---|
-| `postgres18/` | Previous shared instance, kept on port 5434 as a rollback until it is removed |
 | `postgres19/` | Shared PostgreSQL 19 + PostGIS instance. Cluster apps keep their databases here |
 | `vectorchord/` | pgvector-compatible Postgres for vector workloads |
 | `pihole/` | DNS server for the local network |
