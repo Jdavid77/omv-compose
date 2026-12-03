@@ -1,6 +1,6 @@
 services:
   db:
-    image: ghcr.io/jdavid77/postgis:19-3.7@sha256:26222246b8258f4ffbc32236ab54a656cbc3ee788bcd3925afebde55a83ff49f
+    image: ghcr.io/jdavid77/postgis:19-3.7@sha256:02deed948ec8e827ec1fef28a0d622985be804ecb066fae82661bc59db6bb350
     container_name: postgres19
     volumes:
       - ${APPDATA:?APPDATA is not set in global.env}/postgres19:/var/lib/postgresql
