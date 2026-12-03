@@ -45,7 +45,7 @@ services:
       - net.ipv4.conf.all.forwarding=1
       - net.ipv6.conf.all.disable_ipv6=1
   tailscale:
-    image: "tailscale/tailscale:v1.104.7"
+    image: "tailscale/tailscale:v1.106.3"
     container_name: tailnord-tailscale
     volumes:
       - /dev/net/tun:/dev/net/tun
