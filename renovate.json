@@ -1,14 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    ":timezone(Europe/Lisbon)",
-    "docker:enableMajor"
-  ],
-  "rebaseWhen": "conflicted",
+  "extends": ["github>Jdavid77/renovate-preset"],
   "docker-compose": {
-    "managerFilePatterns": [
-      "/^[^/]+/[^/]+\\.yml$/"
-    ]
+    "managerFilePatterns": ["/^[^/]+/[^/]+\\.yml$/"]
   }
 }
